@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.6.24](https://github.com/MattKobayashi/cover-letter-writer/compare/v1.6.23...v1.6.24) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency fastapi to v0.166.0 ([#649](https://github.com/MattKobayashi/cover-letter-writer/issues/649)) ([55d2516](https://github.com/MattKobayashi/cover-letter-writer/commit/55d25165c3ac373821edd52ae223a689f8a0bc50))
+* **deps:** update dependency pypdf to v7.3.1 ([#644](https://github.com/MattKobayashi/cover-letter-writer/issues/644)) ([16b8b51](https://github.com/MattKobayashi/cover-letter-writer/commit/16b8b51ff3125780b42724e43b50ceef913c6d56))
+
 ## [1.6.23](https://github.com/MattKobayashi/cover-letter-writer/compare/v1.6.22...v1.6.23) (2026-12-06)
 
 
