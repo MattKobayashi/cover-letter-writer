@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.29](https://github.com/MattKobayashi/cover-letter-writer/compare/v1.6.28...v1.6.29) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update dependency pypdf to v7.4.2 ([#677](https://github.com/MattKobayashi/cover-letter-writer/issues/677)) ([8f34185](https://github.com/MattKobayashi/cover-letter-writer/commit/8f341858598b3b0cc2e237d1172ac55445070bbf))
+
 ## [1.6.28](https://github.com/MattKobayashi/cover-letter-writer/compare/v1.6.27...v1.6.28) (2026-12-18)
 
 
