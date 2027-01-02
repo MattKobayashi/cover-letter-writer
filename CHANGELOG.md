@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.6.34](https://github.com/MattKobayashi/cover-letter-writer/compare/v1.6.33...v1.6.34) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency fastapi to v0.170.10 ([#701](https://github.com/MattKobayashi/cover-letter-writer/issues/701)) ([6fbefb0](https://github.com/MattKobayashi/cover-letter-writer/commit/6fbefb0874bae588e86d3c7d1d4040bf993fc8f3))
+* **deps:** update dependency fastapi to v0.170.9 ([#699](https://github.com/MattKobayashi/cover-letter-writer/issues/699)) ([8a5632b](https://github.com/MattKobayashi/cover-letter-writer/commit/8a5632b8114cb544d50f8af0241fb9a2b66edeef))
+
 ## [1.6.33](https://github.com/MattKobayashi/cover-letter-writer/compare/v1.6.32...v1.6.33) (2026-12-30)
 
 
